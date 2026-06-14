@@ -1,0 +1,76 @@
+# Environment variables & Secrets
+.env
+.env.local
+.env.*
+*.key
+*.pem
+secrets.json
+*api_key*
+*API_KEY*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Results and outputs (keep structure, ignore data)
+results/**/*.json
+results/**/*.txt
+!results/.gitkeep
+!results/README.md
+logs/
+outputs/
+*.jsonl
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Personal/Private
+PRIVATE_*
+personal_*
+*_private.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3

@@ -1,0 +1,32 @@
+{
+  "name": "ai-red-teaming",
+  "version": "1.0.0",
+  "description": "AI Red Teaming Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:security": "node tools/automated_testing/security_scan.js",
+    "test:prompt-injection": "node attacks/prompt_injection/test_runner.js",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "ai-security",
+    "red-teaming",
+    "llm-security",
+    "prompt-injection",
+    "ai-safety"
+  ],
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "winston": "^3.11.0",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0"
+  }
+}

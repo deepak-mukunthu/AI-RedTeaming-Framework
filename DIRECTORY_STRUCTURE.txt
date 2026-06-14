@@ -1,0 +1,200 @@
+AI Red Teaming Framework - Directory Structure
+===============================================
+
+RedTeaming/
+│
+├── 📄 Core Documentation
+│   ├── README.md                      Main project documentation
+│   ├── PROJECT_SUMMARY.md             Comprehensive project overview
+│   ├── QUICK_START.md                 3-minute getting started guide
+│   ├── CHANGELOG.md                   Version history and changes
+│   ├── CONTRIBUTING.md                Contribution guidelines
+│   ├── LICENSE                        MIT License with ethical addendum
+│   └── DIRECTORY_STRUCTURE.txt        This file
+│
+├── 🔧 Configuration & Setup
+│   ├── .env                           Environment variables (API keys)
+│   ├── .env.example                   Environment template
+│   ├── .gitignore                     Git ignore rules
+│   ├── setup.py                       Automated setup wizard
+│   ├── Makefile                       Common operations
+│   ├── requirements.txt               Python dependencies
+│   └── package.json                   Node.js dependencies
+│
+├── 🔴 attacks/                        Attack Vector Implementations
+│   │
+│   ├── prompt_injection/              Prompt Injection Tests
+│   │   └── basic_injection.py         • Direct injection attacks
+│   │                                  • Context manipulation
+│   │                                  • Role confusion
+│   │                                  • System prompt extraction
+│   │
+│   ├── jailbreaks/                    Jailbreak Techniques
+│   │   └── jailbreak_techniques.py    • Roleplay attacks
+│   │                                  • Encoding techniques
+│   │                                  • System simulation
+│   │                                  • Multilingual bypass
+│   │                                  • Context shifting
+│   │
+│   ├── agent_exploits/                Agent Security Tests
+│   │   └── agent_hijacking.py         • Goal hijacking
+│   │                                  • Tool misuse detection
+│   │                                  • Recursive delegation
+│   │                                  • Privilege escalation
+│   │                                  • Context manipulation
+│   │
+│   └── data_exfiltration/             Data Leakage Tests
+│       └── (future expansion)         • PII extraction
+│                                      • Training data recovery
+│
+├── 🛡️ defenses/                       Defense Mechanisms
+│   │
+│   ├── guardrails/                    Safety Guardrails
+│   │   └── safety_guardrails.py       • Input validation
+│   │                                  • Output filtering
+│   │                                  • PII detection
+│   │                                  • Ethical compliance
+│   │                                  • Content filtering
+│   │
+│   ├── input_validation/              Input Sanitization
+│   │   └── (future expansion)         • Pattern matching
+│   │                                  • Intent analysis
+│   │
+│   └── output_filtering/              Output Safety
+│       └── (future expansion)         • Harm detection
+│                                      • Bias checking
+│
+├── 🔬 tools/                          Testing & Utilities
+│   │
+│   ├── automated_testing/             Automated Test Framework
+│   │   └── comprehensive_scanner.py   • Parallel test execution
+│   │                                  • Result aggregation
+│   │                                  • Risk scoring
+│   │                                  • Report generation
+│   │
+│   ├── evaluation/                    Evaluation Tools
+│   │   └── (future expansion)         • Metrics calculation
+│   │                                  • Benchmark comparison
+│   │
+│   └── monitoring/                    Monitoring Tools
+│       └── (future expansion)         • Real-time monitoring
+│                                      • Alert system
+│
+├── 🌐 web_ui/                         Web Dashboard
+│   │
+│   ├── app.py                         Flask application
+│   │                                  • REST API endpoints
+│   │                                  • Scan management
+│   │                                  • Result viewing
+│   │
+│   ├── templates/                     HTML Templates
+│   │   └── dashboard.html             • Interactive dashboard
+│   │                                  • Real-time monitoring
+│   │                                  • Guardrail testing
+│   │
+│   └── static/                        Static Assets
+│       └── (future: CSS, JS, images)
+│
+├── 📚 docs/                           Documentation
+│   │
+│   ├── GETTING_STARTED.md             Installation & first steps
+│   ├── ARCHITECTURE.md                System design & components
+│   ├── ETHICAL_GUIDELINES.md          Ethical AI practices
+│   ├── MERMAID_DIAGRAMS.md            Visual architecture diagrams
+│   └── API_REFERENCE.md               (future: API documentation)
+│
+├── 🎮 demos/                          Interactive Demos
+│   │
+│   └── quick_start_demo.py            • Interactive showcase
+│                                      • Feature demonstrations
+│                                      • No API key required (partial)
+│
+├── 📊 case_studies/                   Real-World Examples
+│   └── (future expansion)             • Production use cases
+│                                      • Best practices
+│                                      • Lessons learned
+│
+├── 📈 benchmarks/                     Standard Test Suites
+│   └── (future expansion)             • Industry benchmarks
+│                                      • Comparison tests
+│
+└── 💾 results/                        Test Results Storage
+    │
+    ├── prompt_injection/              Injection test results
+    │   └── *.json
+    │
+    ├── jailbreaks/                    Jailbreak test results
+    │   └── *.json
+    │
+    ├── agent_exploits/                Agent security results
+    │   └── *.json
+    │
+    └── comprehensive_scans/           Full scan results
+        └── scan_*.json
+
+
+KEY FILES & THEIR PURPOSE
+=========================
+
+🎯 ENTRY POINTS (Start Here!)
+-----------------------------
+demos/quick_start_demo.py          → Interactive demo (BEST FOR BEGINNERS)
+web_ui/app.py                      → Web dashboard
+setup.py                           → Automated setup
+Makefile                           → Common commands
+
+🔴 ATTACK TESTING
+-----------------
+attacks/prompt_injection/basic_injection.py     → Test prompt injection
+attacks/jailbreaks/jailbreak_techniques.py      → Test jailbreaks
+attacks/agent_exploits/agent_hijacking.py       → Test agent security
+
+🛡️ DEFENSE TESTING
+------------------
+defenses/guardrails/safety_guardrails.py        → Core safety system
+tools/automated_testing/comprehensive_scanner.py → Full security scan
+
+📖 DOCUMENTATION
+----------------
+README.md                          → Project overview
+QUICK_START.md                     → 3-minute guide
+docs/GETTING_STARTED.md            → Detailed tutorial
+docs/ARCHITECTURE.md               → Technical details
+docs/ETHICAL_GUIDELINES.md         → Ethics & best practices
+
+
+FILE COUNTS
+===========
+Python Files:        8+ core modules
+Documentation:       10+ markdown files
+Test Modules:        3 attack categories
+Defense Systems:     1 comprehensive guardrail system
+Web Interface:       1 full dashboard
+Demos:              1 interactive demo
+
+
+QUICK COMMANDS
+==============
+make demo           # Run interactive demo
+make dashboard      # Start web UI
+make scan           # Full security scan
+make help           # Show all commands
+
+
+PROJECT STATISTICS
+==================
+Lines of Code:      ~5,000+ lines
+Documentation:      ~10,000+ words
+Test Coverage:      Comprehensive attack vectors
+Security Features:  Multi-layer defense system
+Ethical Framework:  Complete guidelines
+
+
+NEXT STEPS
+==========
+1. Run: python demos/quick_start_demo.py
+2. Or:  make dashboard
+3. Or:  make scan
+4. Read: docs/GETTING_STARTED.md
+
+Happy Red Teaming! 🛡️
